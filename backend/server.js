@@ -1,6 +1,7 @@
 import express from "express";
 import connectDB from "./libs/dbConnect.js";
 import cors from "cors";
+import multer from "multer";
 import cityRouter from "./routes/cityRoute.js";
 
 connectDB();
